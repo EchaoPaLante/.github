@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Echao pa' lante — Ingeniería de software, arquitectura de sistemas y productos digitales">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="1198" height="238" rx="12" />
+    </clipPath>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-width="0.75" stroke-opacity="0.045" />
+    </pattern>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D11" />
+      <stop offset="100%" stop-color="#12151C" />
+    </linearGradient>
+    <linearGradient id="fade-grid-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0D11" stop-opacity="0.85" />
+      <stop offset="60%" stop-color="#0B0D11" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0B0D11" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect width="1200" height="240" fill="url(#bg-dark)" />
+    <rect width="1200" height="240" fill="url(#grid-dark)" />
+    <rect width="1200" height="240" fill="url(#fade-grid-dark)" />
+
+    <!-- Subtle architectural accent line -->
+    <rect x="72" y="54" width="28" height="2" rx="1" fill="#FAFAFA" fill-opacity="0.75" />
+
+    <!-- Kicker -->
+    <text x="112" y="59" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="2.2">
+      PANAMÁ · ECHAOPALANTE.TECH
+    </text>
+
+    <!-- Brand Wordmark -->
+    <text x="72" y="128" fill="#FAFAFA" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="600" letter-spacing="-1.2">
+      Echao pa' lante
+    </text>
+
+    <!-- Subtitle -->
+    <text x="72" y="168" fill="#A1A1AA" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="-0.1">
+      Ingeniería de software, arquitectura de sistemas y productos digitales.
+    </text>
+
+    <!-- Minimalist forward-momentum geometric mark -->
+    <g transform="translate(972, 74)" fill="none" stroke="#FAFAFA" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter">
+      <polyline points="0,0 44,46 0,92" stroke-opacity="0.16" />
+      <polyline points="38,0 82,46 38,92" stroke-opacity="0.42" />
+      <polyline points="76,0 120,46 76,92" stroke-opacity="0.88" />
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="238" rx="12" fill="none" stroke="#27272A" stroke-width="1.25" />
+</svg>
